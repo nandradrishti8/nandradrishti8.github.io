@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<!-- To edit this site, open it with #edit on the end of the address. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drishti Kaur Nandra | Social impact and policy research</title>
+<meta name="description" content="MSc International Social and Public Policy student at LSE moving into social impact consulting. Research and policy briefs on mental health, disability and inclusion.">
+<meta property="og:title" content="Drishti Kaur Nandra">
+<meta property="og:description" content="Research that helps social programmes reach the people they’re built for.">
+<meta property="og:type" content="profile">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%236B2D4E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400..600&family=Work+Sans:wght@400..600&display=swap">
+<style id="site">
+/* ---------- Colours: change these to restyle the whole site ---------- */
+:root {
+  color-scheme: light dark;
+  --page: #faf8f9;
+  --ink: #231a20;
+  --soft: #63545d;
+  --line: #dfd4da;
+  --accent: #6b2d4e;
+  --on-accent: #ffffff;
+  --panel: #6b2d4e;
+  --panel-ink: #ffffff;
+  --panel-soft: #f0dde6;
+  --serif: "Lora", Georgia, "Times New Roman", serif;
+  --sans: "Work Sans", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #1b1519;
+    --ink: #f2eaee;
+    --soft: #bfadb7;
+    --line: #42353d;
+    --accent: #e6b0c9;
+    --on-accent: #2b111f;
+    --panel: #4c1f37;
+    --panel-ink: #ffffff;
+    --panel-soft: #ecd3df;
+  }
+}
+
+/* ---------- Basics ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 4.5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--sans);
+}
+h1, h2, h3, h4, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; line-height: 1.2; text-wrap: balance; }
+a { color: var(--accent); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.wrap { width: min(100% - 3rem, 68rem); margin-inline: auto; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--on-accent); padding: 0.75rem 1rem; z-index: 20; }
+.skip:focus { left: 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.3rem;
+  border: 1.5px solid var(--accent);
+  border-radius: 4px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-decoration: none;
+  color: var(--accent);
+}
+.btn:hover { background: var(--accent); color: var(--on-accent); }
+.btn.solid { background: var(--accent); color: var(--on-accent); }
+.btn.solid:hover { background: var(--ink); border-color: var(--ink); color: var(--page); }
+.btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* ---------- Top banner ---------- */
+.bar { position: sticky; top: 0; z-index: 10; background: var(--page); border-bottom: 1px solid var(--line); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.5rem; }
+.name { font: 600 1.2rem/1.2 var(--serif); color: var(--ink); text-decoration: none; }
+.links { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 0.25rem 1.75rem; }
+.links a:not(.btn) { color: var(--ink); text-decoration: none; }
+.links a:not(.btn):hover { color: var(--accent); text-decoration: underline; }
+.links .btn { padding: 0.5rem 1rem; }
+.menu { display: none; font: 500 1rem/1 var(--sans); color: var(--ink); background: none; border: 1.5px solid var(--line); border-radius: 4px; padding: 0.7rem 1rem; cursor: pointer; }
+
+/* ---------- Intro ---------- */
+.intro { padding: clamp(3rem, 8vw, 6rem) 0 clamp(3rem, 6vw, 4.5rem); }
+.intro-grid { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.intro h1 { font-size: clamp(2.75rem, 7.2vw, 5.25rem); line-height: 1.04; letter-spacing: -0.02em; }
+.lead { font: 400 clamp(1.25rem, 2.4vw, 1.6rem)/1.4 var(--serif); color: var(--accent); margin-top: 1.25rem; max-width: 38ch; text-wrap: balance; }
+.intro-text { margin: 1.5rem 0 2rem; max-width: 58ch; }
+.photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; background: var(--line); }
+.no-photo .intro-grid { grid-template-columns: minmax(0, 1fr); }
+.no-photo .photo { display: none; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem 2rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); padding-top: 1.75rem; border-top: 1px solid var(--line); }
+.facts dt { color: var(--soft); font-size: 0.95rem; }
+.facts dd { font-weight: 500; line-height: 1.45; }
+
+/* ---------- Motivation ---------- */
+.why { background: var(--panel); color: var(--panel-ink); min-height: 88vh; display: grid; align-items: center; padding: clamp(4rem, 10vw, 7rem) 0; }
+.why h2 { font: 500 1.0625rem/1.4 var(--sans); color: var(--panel-soft); }
+.why .big { font: 500 clamp(1.9rem, 4.9vw, 3.6rem)/1.18 var(--serif); letter-spacing: -0.01em; margin: 1.25rem 0 2.5rem; max-width: 21ch; text-wrap: balance; }
+.why .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 34rem)); gap: 1.5rem 3.5rem; }
+.why :focus-visible { outline-color: var(--panel-ink); }
+
+/* ---------- Sections ---------- */
+.sec { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.sec + .sec { border-top: 1px solid var(--line); }
+.sec > .wrap > h2 { font-size: clamp(2rem, 4vw, 2.75rem); letter-spacing: -0.01em; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.group { font-size: 1.35rem; color: var(--accent); margin: 3.5rem 0 0; padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
+.group:first-of-type { margin-top: 0; }
+
+/* Two-column rows: details on the left, content on the right */
+.row { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 0.5rem 3rem; padding: 2rem 0; }
+.row + .row { border-top: 1px solid var(--line); }
+.row > div { grid-column: 2; }
+.row .when { margin: 0; color: var(--soft); line-height: 1.5; }
+.row h3, .row h4 { font-size: 1.4rem; line-height: 1.3; max-width: 44ch; }
+.row p { margin-top: 0.75rem; max-width: 64ch; }
+.row .org { margin-top: 0.2rem; color: var(--soft); }
+.row .go { margin-top: 1rem; font-weight: 500; }
+.plain .row:first-child { padding-top: 0; }
+.plain .row:last-child { padding-bottom: 0; }
+
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 3rem; }
+.skills h3 { font-size: 1.25rem; padding-bottom: 0.75rem; margin-bottom: 0.75rem; border-bottom: 1px solid var(--line); }
+.skills li { padding: 0.2rem 0; }
+
+/* ---------- Contact and footer ---------- */
+.contact { background: var(--panel); color: var(--panel-ink); padding: clamp(4rem, 9vw, 6.5rem) 0; }
+.contact h2 { font-size: clamp(2.25rem, 5vw, 3.5rem); letter-spacing: -0.01em; }
+.contact p { margin: 1rem 0 2rem; max-width: 52ch; }
+.contact .btn { border-color: var(--panel-ink); color: var(--panel-ink); }
+.contact .btn:hover, .contact .btn.solid { background: var(--panel-ink); color: #4c1f37; }
+.contact .btn.solid:hover { background: var(--panel-soft); border-color: var(--panel-soft); }
+.contact :focus-visible { outline-color: var(--panel-ink); }
+footer { padding: 1.75rem 0; color: var(--soft); font-size: 0.95rem; }
+
+/* ---------- Smaller screens ---------- */
+@media (max-width: 60rem) {
+  .facts { grid-template-columns: repeat(2, 1fr); }
+  .menu { display: block; }
+  .links { display: none; position: absolute; inset: 100% 0 auto; flex-flow: column nowrap; align-items: stretch; gap: 0; padding: 0.5rem 1.5rem 1.5rem; background: var(--page); border-bottom: 1px solid var(--line); }
+  .links.open { display: flex; }
+  .links a:not(.btn) { padding: 0.8rem 0; border-bottom: 1px solid var(--line); }
+  .links .btn { margin-top: 1.25rem; text-align: center; padding: 0.8rem 1rem; }
+}
+@media (max-width: 48rem) {
+  .intro-grid { grid-template-columns: minmax(0, 1fr); }
+  .photo { max-width: 13rem; }
+  .why { min-height: 0; }
+  .why .cols, .skills { grid-template-columns: minmax(0, 1fr); }
+  .row { grid-template-columns: minmax(0, 1fr); padding: 1.6rem 0; }
+  .row > div { grid-column: 1; }
+}
+@media print {
+  .bar, .btns { display: none; }
+  .why { min-height: 0; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ==================== TOP BANNER ==================== -->
+<header class="bar">
+  <div class="wrap">
+    <a class="name" href="#top">Drishti Kaur Nandra</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#motivation">Motivation</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#writing">Writing</a>
+      <a class="btn solid" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ==================== INTRO ==================== -->
+<section class="intro" id="top">
+  <div class="wrap">
+    <div class="intro-grid">
+      <div>
+        <h1>Drishti Kaur Nandra</h1>
+        <p class="lead">Research that helps social programmes reach the people they’re built for.</p>
+        <p class="intro-text">I’m an MSc International Social and Public Policy student at LSE, with a background in psychology and sociology. My research looks at what happens to people when the systems meant to support them fall short, from practitioners carrying secondary trauma to people living with HIV. I’m moving into social impact consulting to help charities, funders and companies find out who their programmes reach, who they miss, and what to change.</p>
+        <div class="btns">
+          <a class="btn solid" href="mailto:nandradrishti8@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/drishtinandra8" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+      <figure class="photo">
+        <img src="photo.jpg" alt="Drishti Kaur Nandra" onerror="this.closest('.intro').classList.add('no-photo')">
+      </figure>
+    </div>
+    <dl class="facts">
+      <div><dt>Based in</dt><dd>London, UK</dd></div>
+      <div><dt>Background</dt><dd>Psychology and sociology</dd></div>
+      <div><dt>Looking for</dt><dd>Social impact consulting and evaluation roles</dd></div>
+      <div><dt>Languages</dt><dd>Punjabi, Hindi and English</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ==================== MOTIVATION ==================== -->
+<section class="why" id="motivation">
+  <div class="wrap">
+    <h2>Why I do this work</h2>
+    <p class="big">My work started with individuals. It led me to the systems around them.</p>
+    <div class="cols">
+      <p>As a psychology student, I interviewed mental health practitioners about secondary trauma, surveyed people living with HIV in public hospitals, and ran mental health sessions for students from low-income communities.</p>
+      <p>Much of what people were dealing with was shaped by the services and policies around them. That is why I moved into social policy. I want to do research that changes how services are designed, and who they are designed for.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== RESEARCH AND PROJECTS ==================== -->
+<section class="sec" id="research">
+  <div class="wrap">
+    <h2>Research and projects</h2>
+
+    <h3 class="group">Policy briefs</h3>
+    <div class="list" data-kind="work" data-add="Add a policy brief">
+    <article class="row">
+      <p class="when">September 2026</p>
+      <div>
+        <h4>Strengthening Coping-Focused Support for People Living with HIV in Public Hospital Settings in India</h4>
+        <p>Written for India’s National AIDS Control Organisation. It uses a study of 121 adults and a review of national guidelines to recommend a six-month controlled pilot of coping-focused support at three or four treatment centres.</p>
+        <p class="go"><a href="https://github.com/nandradrishti8/hiv-coping-resilience-policy-brief/blob/main/Policy_Brief_HIV_Coping_Resilience.pdf" target="_blank" rel="noopener">Read the HIV brief (PDF)<span class="sr">, opens in a new tab</span></a></p>
+      </div>
+    </article>
+    <article class="row">
+      <p class="when">2026<br>Part of a two-person project</p>
+      <div>
+        <h4>Pride for All: Closing the Inclusion Gap for Disability and Rural Communities</h4>
+        <p>Argues that the exclusion of disabled and rural LGBTQIA+ people from Pride in India is mainly a failure to enforce laws that already exist. Based on two interviews and a site visit along the Delhi Pride route.</p>
+        <p class="go"><a href="https://github.com/nandradrishti8/Pride-for-All-Policy-Brief/blob/main/Pride_for_All_Policy_Brief-3.pdf" target="_blank" rel="noopener">Read the Pride brief (PDF)<span class="sr">, opens in a new tab</span></a></p>
+      </div>
+    </article>
+    </div>
+
+    <h3 class="group">Research papers</h3>
+    <div class="list" data-kind="work" data-add="Add a research paper">
+    <article class="row">
+      <p class="when">2025<br>First author</p>
+      <div>
+        <h4>Coping and resilience in people living with HIV</h4>
+        <p>I led this study from design to publication, with 121 adults at three public hospitals in north India. Emotional support and positive reframing were linked to higher resilience, and self-blame to lower resilience.</p>
+        <p>Published in the <em>Indian Journal of Psychology</em>, 20(1), 173–178.</p>
+      </div>
+    </article>
+    <article class="row">
+      <p class="when">2024 to 2026<br>Undergraduate research lead</p>
+      <div>
+        <h4>Secondary trauma among Indian mental health practitioners</h4>
+        <p>I designed the study, carried out 18 semi-structured interviews and a full thematic analysis, and turned the findings into practice recommendations. Presented at the 34th NAOP Annual Convention in February 2025.</p>
+      </div>
+    </article>
+    </div>
+
+    <h3 class="group">Independent project</h3>
+    <div class="list" data-kind="work" data-add="Add a project">
+    <article class="row">
+      <p class="when">2026<br>Data analysis in R</p>
+      <div>
+        <h4>Education and employment for disabled adults in the UK</h4>
+        <p>An analysis of official UK data. Between 2013–14 and 2020–21, disabled adults’ employment rose from 44% to 52%, but the gap with non-disabled adults narrowed only from about 34 to 29 percentage points.</p>
+        <p class="go"><a href="https://github.com/nandradrishti8/disability-employment-uk-" target="_blank" rel="noopener">See the data and code<span class="sr">, opens in a new tab</span></a></p>
+      </div>
+    </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== EXPERIENCE ==================== -->
+<section class="sec" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="plain list" data-kind="role" data-add="Add an experience">
+      <article class="row">
+        <p class="when">Aug 2025 to Aug 2026</p>
+        <div>
+          <h3>Research Assistant</h3>
+          <p class="org">Affective Regulation and Cognition Lab, Yale University</p>
+          <p>Screened studies for a meta-analysis on depression, cleaned study data and drafted responses to peer reviewers.</p>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when">Jul to Aug 2025</p>
+        <div>
+          <h3>Research Assistant</h3>
+          <p class="org">SIGNAL Lab</p>
+          <p>Carried out a systematic review and thematic analysis of more than 20 studies on prejudice-reduction interventions.</p>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when">2024 to 2026</p>
+        <div>
+          <h3>Director of Research and Advocacy</h3>
+          <p class="org">Girl Up Bani, a UN Foundation initiative</p>
+          <p>Led a team of 13 working on gender equity, reproductive rights and inclusive education, and edited the magazine <em>Not a Footnote</em>.</p>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when">Mar to May 2024</p>
+        <div>
+          <h3>Community Intern</h3>
+          <p class="org">Pratyek, a child rights and education NGO</p>
+          <p>Designed and delivered four mental health literacy sessions for more than 20 students from low-income communities.</p>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when">Oct to Dec 2023</p>
+        <div>
+          <h3>Community Intern</h3>
+          <p class="org">National Centre for Promotion of Employment for Disabled People (NCPEDP)</p>
+          <p>Built a database tracking more than 200 scholarship recipients with disabilities, and designed a vocational skills workshop framework.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SKILLS ==================== -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>Research</h3>
+        <ul>
+          <li>Study design</li>
+          <li>Semi-structured interviews</li>
+          <li>Thematic analysis</li>
+          <li>Systematic review</li>
+          <li>Statistical analysis</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Policy and communication</h3>
+        <ul>
+          <li>Policy briefs</li>
+          <li>Evidence reviews</li>
+          <li>Writing for the public</li>
+          <li>Editing</li>
+          <li>Workshop design</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tools</h3>
+        <ul>
+          <li>R and JASP</li>
+          <li>NVivo</li>
+          <li>Excel and Tableau</li>
+          <li>Qualtrics and Zotero</li>
+          <li>Figma and Canva</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== EDUCATION ==================== -->
+<section class="sec" id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="plain list" data-kind="role" data-add="Add a qualification">
+      <article class="row">
+        <p class="when">2026 to 2027</p>
+        <div>
+          <h3>MSc International Social and Public Policy</h3>
+          <p class="org">London School of Economics and Political Science</p>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when">2022 to 2026</p>
+        <div>
+          <h3>BA Psychology, minor in Sociology</h3>
+          <p class="org">Jesus and Mary College, University of Delhi</p>
+          <p>First Division, CGPA 8.73/10. Modules included Statistics with R, Inferential Statistics, Sociological Research, Community Psychology and Psychology of Gender.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== WRITING ==================== -->
+<section class="sec" id="writing">
+  <div class="wrap">
+    <h2>Writing</h2>
+    <div class="plain list" data-kind="role" data-add="Add a piece of writing">
+      <article class="row">
+        <p class="when">Articles</p>
+        <div>
+          <h3>Psychologs</h3>
+          <p>Articles for a general audience on psychology and mental health, including stigma and inclusive practice.</p>
+        </div>
+      </article>
+      <article class="row">
+        <p class="when">Magazine</p>
+        <div>
+          <h3>Not a Footnote</h3>
+          <p>Girl Up Bani’s magazine on the gendered realities of conflict. I edited it and wrote the editor’s note.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== GET IN TOUCH ==================== -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I’m interested in social impact consulting and evaluation roles. Email is the best way to reach me.</p>
+    <div class="btns">
+      <a class="btn solid" href="mailto:nandradrishti8@gmail.com">nandradrishti8@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/drishtinandra8" target="_blank" rel="noopener">LinkedIn<span class="sr"> (opens in a new tab)</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Drishti Kaur Nandra</div>
+</footer>
+
+<script id="app">
+(function () {
+  var button = document.querySelector('.menu');
+  var links = document.getElementById('links');
+  function setOpen(open) {
+    links.classList.toggle('open', open);
+    button.setAttribute('aria-expanded', String(open));
+    button.textContent = open ? 'Close' : 'Menu';
+  }
+  button.addEventListener('click', function () { setOpen(!links.classList.contains('open')); });
+  links.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && links.classList.contains('open')) { setOpen(false); button.focus(); }
+  });
+})();
+</script>
+<script id="editor">
+/* ---------- Built-in editor. Open the site with #edit on the end of the address to use it. ----------
+   Visitors never see it, and nothing it does changes the live site until a saved copy is uploaded. */
+(function () {
+  var UPLOAD = 'https://github.com/nandradrishti8/nandradrishti8.github.io/upload/main/html5up-txt';
+  var TEXT = 'h1,h2,h3,h4,.lead,.intro-text,.why p,.contact p,.row p:not(.go),li,dt,dd,.go a,.btns a';
+  var KINDS = {
+    work: '<p class="when" data-ph="Date, your role"></p><div><h4 data-ph="Title"></h4><p data-ph="What it is and what you did"></p></div>',
+    role: '<p class="when" data-ph="Dates"></p><div><h3 data-ph="Role or title"></h3><p class="org" data-ph="Organisation"></p><p data-ph="What you did"></p></div>'
+  };
+  var main = document.getElementById('main'), nav = document.getElementById('links');
+  var on = false, stack = [], last, bar, linkBox, linkInput, note, picker, current;
+
+  function all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function make(tag, props) { var el = document.createElement(tag); Object.assign(el, props || {}); el.setAttribute('data-ed', ''); return el; }
+  function button(label, fn) { var b = make('button', { type: 'button', textContent: label, className: 'ed-b' }); b.addEventListener('click', function (e) { e.preventDefault(); fn(b); }); return b; }
+  function blank(el) { var c = el.cloneNode(true); all('.sr,[data-ed]', c).forEach(function (x) { x.remove(); }); return !c.textContent.trim() && !c.querySelector('img'); }
+
+  /* Remove everything the editor added, so what is saved is an ordinary page */
+  function clean(root) {
+    all('[data-ed]', root).forEach(function (x) { x.remove(); });
+    all('[contenteditable]', root).forEach(function (x) { x.removeAttribute('contenteditable'); x.removeAttribute('spellcheck'); });
+    return root;
+  }
+  function snap() { return JSON.stringify([clean(main.cloneNode(true)).innerHTML, clean(nav.cloneNode(true)).innerHTML]); }
+  function commit() { var s = snap(); if (s !== last) { stack.push(last); if (stack.length > 40) stack.shift(); last = s; note.textContent = 'You have changes that are not saved yet.'; } }
+  function undo() {
+    commit();
+    if (!stack.length) { note.textContent = 'Nothing to undo.'; return; }
+    last = stack.pop(); var s = JSON.parse(last);
+    main.innerHTML = s[0]; nav.innerHTML = s[1]; hideLink(); decorate();
+  }
+  function change(fn) { commit(); fn(); decorate(); commit(); }
+  function move(el, dir, sel) {
+    var to = dir < 0 ? el.previousElementSibling : el.nextElementSibling;
+    while (to && !to.matches(sel)) to = dir < 0 ? to.previousElementSibling : to.nextElementSibling;
+    if (to) change(function () { dir < 0 ? to.before(el) : to.after(el); });
+    el.scrollIntoView({ block: 'center' });
+  }
+  function tools(items) { var t = make('div', { className: 'ed-tools' }); items.forEach(function (i) { t.appendChild(i); }); return t; }
+  function row(kind) { var a = document.createElement('article'); a.className = 'row'; a.innerHTML = KINDS[kind] || KINDS.role; return a; }
+  function focusFirst(el) { var f = el.querySelector('h2,h3,h4') || el; f.focus(); el.scrollIntoView({ block: 'center' }); }
+
+  function decorate() {
+    clean(main); clean(nav);
+    all('.row', main).forEach(function (r) {
+      if (!r.querySelector('.when')) { var w = document.createElement('p'); w.className = 'when'; w.setAttribute('data-ph', 'Dates'); r.prepend(w); }
+      (r.lastElementChild || r).appendChild(tools([
+        button('Move up', function () { move(r, -1, '.row'); }),
+        button('Move down', function () { move(r, 1, '.row'); }),
+        button('Add link', function () {
+          var p = document.createElement('p'); p.className = 'go';
+          p.innerHTML = '<a href="" target="_blank" rel="noopener">Read more</a>';
+          change(function () { r.lastElementChild.appendChild(p); });
+          p.firstChild.focus();
+        }),
+        button('Delete', function () { change(function () { r.remove(); }); })
+      ]));
+    });
+    all('.list', main).forEach(function (l) {
+      l.before(tools([button('+ ' + (l.dataset.add || 'Add an entry'), function () {
+        var r = row(l.dataset.kind); change(function () { l.prepend(r); }); focusFirst(r);
+      })]));
+    });
+    all('.skills ul', main).forEach(function (u) {
+      u.after(tools([button('+ Add a skill', function () { addItem(u, null); })]));
+    });
+    all('.why .cols', main).forEach(function (c) {
+      c.after(tools([button('+ Add a paragraph', function () {
+        var p = document.createElement('p'); p.setAttribute('data-ph', 'Write your paragraph'); change(function () { c.appendChild(p); }); p.focus();
+      })]));
+    });
+    all('.sec', main).forEach(function (s) {
+      var link = nav.querySelector('a[href="#' + s.id + '"]');
+      s.querySelector('.wrap').prepend(tools([
+        button('Section up', function () { move(s, -1, '.sec'); }),
+        button('Section down', function () { move(s, 1, '.sec'); }),
+        button(link ? 'Remove from top menu' : 'Add to top menu', function () {
+          change(function () {
+            if (link) { link.remove(); return; }
+            var a = document.createElement('a'), h = s.querySelector('h2');
+            a.href = '#' + s.id; a.textContent = (h && h.textContent.trim()) || 'New section';
+            nav.insertBefore(a, nav.querySelector('.btn'));
+          });
+        }),
+        button('Delete section', function () { change(function () { if (link) link.remove(); s.remove(); }); })
+      ]));
+    });
+    all(TEXT, main).concat(all('a', nav)).forEach(function (el) {
+      if (el.closest('[data-ed]')) return;
+      el.setAttribute('contenteditable', 'true'); el.setAttribute('spellcheck', 'true');
+    });
+  }
+  function addItem(list, after) {
+    var li = document.createElement('li'); li.setAttribute('data-ph', 'New skill');
+    change(function () { after ? after.after(li) : list.appendChild(li); }); li.focus();
+  }
+  function addSection() {
+    var s = document.createElement('section'); s.className = 'sec'; s.id = 'section-' + Date.now().toString(36);
+    s.innerHTML = '<div class="wrap"><h2 data-ph="Section title"></h2><div class="plain list" data-kind="role" data-add="Add an entry"></div></div>';
+    s.querySelector('.list').appendChild(row('role'));
+    change(function () { main.insertBefore(s, document.getElementById('contact')); }); focusFirst(s);
+  }
+
+  /* Links */
+  function address(v) {
+    v = v.trim();
+    if (!v || /^(https?:|mailto:|#)/i.test(v)) return v;
+    if (/^[^\s@\/]+@[^\s@\/]+\.[^\s@\/]+$/.test(v)) return 'mailto:' + v;
+    if (/^[a-z][a-z0-9+.-]*:/i.test(v)) return '';
+    return 'https://' + v;
+  }
+  function showLink(a) { current = a; linkBox.hidden = false; linkInput.value = a.getAttribute('href') || ''; }
+  function hideLink() { current = null; linkBox.hidden = true; }
+
+  /* Photo: shrunk and stored inside the page, so there is no second file to upload */
+  function setPhoto(file) {
+    var url = URL.createObjectURL(file), img = new Image();
+    img.onload = function () {
+      var k = Math.min(1, 900 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      change(function () {
+        main.querySelector('.photo img').src = c.toDataURL('image/jpeg', 0.86);
+        document.getElementById('top').classList.remove('no-photo');
+      });
+      URL.revokeObjectURL(url);
+    };
+    img.onerror = function () { note.textContent = 'That photo could not be opened. Try a JPG or PNG.'; };
+    img.src = url;
+  }
+
+  /* Save */
+  function build() {
+    var c = clean(document.documentElement.cloneNode(true));
+    all('script:not(#app):not(#editor):not([type="application/ld+json"]), style:not(#site)', c).forEach(function (x) { x.remove(); });
+    Array.prototype.slice.call(c.querySelector('body').children).forEach(function (x) { if (!x.matches('.skip,.bar,main,footer,script')) x.remove(); });
+    [c, c.querySelector('body')].forEach(function (x) { Array.prototype.slice.call(x.attributes).forEach(function (a) { if (a.name !== 'lang') x.removeAttribute(a.name); }); });
+    all('.go a, .btns a', c).forEach(function (a) { if (blank(a) || !a.getAttribute('href')) (a.closest('.go') || a).remove(); });
+    all('h1,h2,h3,h4,p,li,dt,dd,#links a', c).forEach(function (x) { if (!x.matches('.go') && blank(x)) x.remove(); });
+    all('.row,.facts div', c).forEach(function (x) { if (blank(x)) x.remove(); });
+    all('[data-ph]', c).forEach(function (x) { x.removeAttribute('data-ph'); });
+    c.querySelector('#top').classList.remove('no-photo');
+    c.querySelector('#links').classList.remove('open');
+    var m = c.querySelector('.menu'); m.textContent = 'Menu'; m.setAttribute('aria-expanded', 'false');
+    return '<!DOCTYPE html>\n' + c.outerHTML + '\n';
+  }
+  function save() {
+    commit();
+    var missing = all('.go a', main).filter(function (a) { return !a.getAttribute('href'); })[0];
+    if (missing) { missing.focus(); showLink(missing); note.textContent = 'This link has no address yet. Add one, or delete its text, then save again.'; return; }
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([build()], { type: 'text/html' })); a.download = 'index.html'; a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+    stack = []; saved = last;
+    note.innerHTML = 'Saved to your downloads. If it is called index (1).html, rename it <b>index.html</b>, then <a href="' + UPLOAD + '" target="_blank" rel="noopener">upload it to GitHub</a>.';
+  }
+  var saved;
+
+  var css = 'body.editing{padding-bottom:9rem}' +
+    '.editing [contenteditable]{outline:1px dashed #9a8a93;outline-offset:2px;cursor:text;min-width:3rem}' +
+    '.editing [contenteditable]:focus{outline:2px solid #1a73e8}' +
+    '.editing .why [contenteditable],.editing .contact [contenteditable]{outline-color:#d9b9c9}' +
+    '.editing [contenteditable]:empty::before{content:"Empty, will not show";opacity:.6;font-style:italic}' +
+    '.editing [data-ph]:empty::before{content:attr(data-ph)}' +
+    '.ed-tools{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}' +
+    '.ed-b{font:500 .875rem/1 "Work Sans",Arial,sans-serif;padding:.55rem .75rem;border:1px solid #8a7a83;border-radius:4px;background:#fff;color:#231a20;cursor:pointer}' +
+    '.ed-b:hover{background:#efe6eb}.ed-b.main{background:#1a5fc4;border-color:#1a5fc4;color:#fff}' +
+    '.ed-bar{position:fixed;inset:auto 0 0;z-index:50;background:#fff;color:#231a20;border-top:2px solid #1a5fc4;padding:.8rem 1.25rem;display:grid;gap:.6rem;font:400 .95rem/1.4 "Work Sans",Arial,sans-serif}' +
+    '.ed-bar .ed-tools{margin:0}.ed-bar a{color:#1a5fc4}.ed-bar label{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}.ed-bar [hidden]{display:none}' +
+    '.ed-bar input[type=text]{flex:1 1 16rem;font:inherit;padding:.45rem .6rem;border:1px solid #8a7a83;border-radius:4px;background:#fff;color:#231a20}';
+
+  function start() {
+    if (on) return; on = true;
+    document.body.classList.add('editing');
+    document.head.appendChild(make('style', { textContent: css }));
+    note = make('div', { textContent: 'Click any text to change it. Clear a line completely to remove it.' }); note.setAttribute('role', 'status');
+    linkInput = make('input', { type: 'text', placeholder: 'Paste a web or email address' });
+    linkBox = make('label', { textContent: 'Link goes to' }); linkBox.appendChild(linkInput); linkBox.hidden = true;
+    linkInput.addEventListener('change', function () {
+      if (!current) return; var v = address(linkInput.value); current.setAttribute('href', v); linkInput.value = v;
+      if (/^https?:/.test(v)) { current.target = '_blank'; current.rel = 'noopener'; } else { current.removeAttribute('target'); }
+      commit();
+    });
+    picker = make('input', { type: 'file', accept: 'image/*', hidden: true });
+    picker.addEventListener('change', function () { if (picker.files[0]) setPhoto(picker.files[0]); picker.value = ''; });
+    var saveB = button('Save page', save); saveB.classList.add('main');
+    bar = make('div', { className: 'ed-bar' });
+    [note, linkBox, tools([saveB, button('Undo', undo), button('+ Add a section', addSection), button('Choose photo', function () { picker.click(); }),
+      button('Leave editing', function () { location.href = location.pathname; })]), picker].forEach(function (x) { bar.appendChild(x); });
+    document.body.appendChild(bar);
+    decorate(); last = saved = snap();
+    window.addEventListener('load', function () { if (!stack.length) last = saved = snap(); });
+
+    document.addEventListener('click', function (e) { var a = e.target.closest('main a, #links a, .name'); if (a && !e.target.closest('[data-ed]')) e.preventDefault(); }, true);
+    document.addEventListener('focusin', function (e) {
+      if (e.target.closest('.ed-bar')) return;
+      if (e.target.matches('main a[contenteditable]')) showLink(e.target); else hideLink();
+    });
+    document.addEventListener('focusout', function (e) { if (e.target.isContentEditable) commit(); });
+    document.addEventListener('input', function (e) { if (e.target.isContentEditable && blank(e.target) && !e.target.matches('a')) e.target.innerHTML = ''; });
+    document.addEventListener('paste', function (e) {
+      if (!e.target.closest('[contenteditable]')) return;
+      e.preventDefault(); document.execCommand('insertText', false, e.clipboardData.getData('text/plain').replace(/\s*\n\s*/g, ' ').trim());
+    });
+    document.addEventListener('keydown', function (e) {
+      var t = e.target; if (!t.isContentEditable) return;
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        if (t.matches('li')) addItem(t.parentNode, t);
+        else if (t.matches('p')) { if (!document.execCommand('insertLineBreak')) document.execCommand('insertHTML', false, '<br>'); }
+      } else if (e.key === 'Backspace' && t.matches('li') && blank(t)) {
+        e.preventDefault(); var p = t.previousElementSibling; change(function () { t.remove(); }); if (p) p.focus();
+      }
+    });
+    window.addEventListener('beforeunload', function (e) { commit(); if (last !== saved) { e.preventDefault(); e.returnValue = ''; } });
+  }
+  function check() { if (location.hash === '#edit') start(); }
+  window.addEventListener('hashchange', check); check();
+})();
+</script>
+</body>
+</html>
